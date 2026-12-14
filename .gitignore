@@ -1,0 +1,5 @@
+.venv/
+.env
+history.csv
+practice.py
+__pycache__/
