@@ -10,3 +10,9 @@ def home():
 @app.get("/stats")
 def stats():
     return get_stats()
+@app.get("/stats/{name}")
+def one_stat(name: str):
+    stats = get_stats()
+    if name not in stats:
+                raise HTTPException(status_code=404, detail="Unknown stat")
+    return {name : stats[name]}
