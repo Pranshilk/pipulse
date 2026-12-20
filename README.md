@@ -16,7 +16,7 @@ fastapi dev main.py
 | Endpoint | Returns |
 |---|---|
 | `GET /` | a status message |
-| `GET /stats` | CPU, RAM and disk usage |
+| `GET /stats` | CPU, RAM and disk usage and temperature |
 | `GET /stats/{name}` | one reading, or 404 if unknown |
 
 Interactive docs: http://127.0.0.1:8000/docs
